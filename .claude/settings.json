@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(pip install:*)",
+      "Bash(pip index:*)",
+      "Bash(python -c \"from main import app; print\\(f''Backend OK: {len\\([r for r in app.routes]\\)} routes''\\)\")",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(python -c \":*)",
+      "Bash(python -c \"from main import app; print\\(''OK''\\)\")",
+      "Bash(python -c \"from main import app; from agents.cartographer import Cartographer; from agents.architect import Architect; print\\(''Backend OK''\\)\")"
+    ]
+  }
+}

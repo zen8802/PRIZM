@@ -1,0 +1,251 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Fare,Embarked
+1,0,3,Edwards Mr Alfred,male,29,0,0,12.52,S
+2,0,3,Green Mr Louis,male,24,0,0,5.96,S
+3,0,3,Parker Mr Leonard,male,57,1,1,6.62,S
+4,0,1,Carter Mr Ernest,male,65,0,2,61.33,C
+5,0,3,Hayes Mr Andrew,male,18,0,0,10.51,S
+6,1,3,Campbell Miss Lucy,female,16,0,0,14.05,S
+7,0,3,Myers Miss Clara,female,26,3,0,6.55,S
+8,1,3,Hughes Mrs Walter (Rose),female,11,1,0,24.97,C
+9,0,3,Anderson Mr Joseph,male,14,4,0,10.06,S
+10,1,2,Miller Miss Minnie,female,23,0,0,3.82,S
+11,1,2,Simmons Miss Minnie,female,31,0,0,17.05,S
+12,0,3,Cook Mr John,male,34,3,0,12.43,S
+13,1,1,Hunt Mrs Walter (Clara),female,41,4,0,110.07,S
+14,0,3,Allen Mr Philip,male,19,0,3,10.56,S
+15,1,1,Miller Mr Joseph,male,46,1,0,6.76,Q
+16,1,1,White Mr Alexander,male,49,0,0,18.63,Q
+17,0,1,Wright Mr Charles,male,59,3,0,40.85,Q
+18,1,1,Washington Miss Beatrice,female,38,0,3,52.7,Q
+19,0,3,Holland Mrs Robert (Edith),female,2,0,1,11.89,C
+20,1,1,Murphy Mr Harold,male,60,0,0,28.7,S
+21,1,2,Martin Miss Lillian,female,14,4,0,23.27,S
+22,0,3,Washington Mr Oscar,male,19,0,1,3.49,S
+23,0,2,Myers Miss Martha,female,36,0,0,25.08,S
+24,1,2,Stewart Miss Helen,female,47,0,0,17.05,S
+25,0,3,Rogers Miss Beatrice,female,14,0,0,9.7,S
+26,0,1,Jackson Mr Norman,male,31,0,0,71.82,Q
+27,0,2,Holland Mr Cecil,male,46,2,0,8.58,S
+28,1,3,Moore Miss Mildred,female,33,0,0,13.12,Q
+29,0,3,Foster Miss Josephine,female,27,3,2,12.26,S
+30,1,1,Hughes Miss Mabel,female,48,0,0,9.15,C
+31,0,2,Price Mr Richard,male,37,1,0,12.61,S
+32,0,3,Simmons Mr Leonard,male,22,0,0,16.0,Q
+33,1,2,Stone Mrs John (Ella),female,30,0,2,16.61,S
+34,0,2,Turner Mr Daniel,male,48,0,1,25.63,S
+35,0,3,Cooper Mr Michael,male,30,4,0,2.23,S
+36,0,1,Murphy Mrs Louis (Anna),female,27,0,0,58.95,S
+37,0,1,West Mr Thomas,male,51,0,0,49.81,S
+38,0,3,Cook Mrs Herbert (Jean),female,36,0,0,15.27,C
+39,0,3,Bell Mr William,male,9,1,1,12.48,S
+40,0,1,Brooks Mr Richard,male,60,0,0,70.16,S
+41,0,3,Coleman Mr Alexander,male,16,0,0,8.57,Q
+42,0,2,Stewart Mr William,male,32,0,0,15.35,S
+43,0,3,Wood Mr Harry,male,26,0,2,10.03,C
+44,1,1,Allen Miss Catherine,female,37,0,0,71.29,S
+45,0,3,Fox Mr Victor,male,27,0,0,6.19,S
+46,0,3,Clark Mr Lawrence,male,22,1,0,12.79,Q
+47,0,1,Ward Mr Daniel,male,49,0,0,61.93,S
+48,1,1,Wilson Miss Margaret,female,26,0,0,160.59,C
+49,0,1,Wallace Mr Edward,male,62,0,1,52.08,S
+50,0,2,Graham Mr Clarence,male,35,2,0,20.85,C
+51,1,3,Chapman Mr Norman,male,34,0,0,11.32,Q
+52,0,3,Jones Mr Raymond,male,18,2,0,4.97,C
+53,0,3,Holland Mr Michael,male,35,0,0,8.98,S
+54,0,2,Mitchell Mr Howard,male,34,0,0,31.23,S
+55,1,1,Cooper Miss Catherine,female,24,4,2,41.16,Q
+56,0,3,Murphy Mrs Frederick (Bertha),female,28,0,1,8.54,S
+57,1,3,Parker Miss Julia,female,17,1,0,7.33,S
+58,0,2,Ford Mr Ralph,male,25,1,1,9.38,S
+59,1,2,Graham Miss Ethel,female,20,3,0,13.67,S
+60,0,3,Green Miss Ethel,female,21,1,0,0,S
+61,1,1,Simmons Miss Gertrude,female,42,0,0,70.65,S
+62,0,2,Miller Mr Robert,male,25,1,0,12.96,S
+63,0,1,Watson Mr Henry,male,12,0,0,43.41,S
+64,1,1,Patterson Miss Edith,female,45,0,1,88.77,C
+65,0,3,Bell Mr Henry,male,40,0,3,15.24,S
+66,1,1,Jackson Miss Harriet,female,32,4,1,37.89,S
+67,0,1,Cooper Mr Carl,male,32,0,0,89.3,C
+68,0,1,Price Mr Joseph,male,64,2,0,86.85,C
+69,0,2,Fox Mr Victor,male,30,4,0,20.52,Q
+70,0,3,Watson Mr Lawrence,male,13,0,2,6.22,Q
+71,0,3,Carter Mr Thomas,male,29,0,0,3.79,S
+72,0,3,Murphy Miss Martha,female,26,0,0,18.66,S
+73,0,2,Butler Mr Carl,male,42,4,0,17.77,S
+74,0,3,King Mrs Arthur (Martha),female,33,4,0,12.49,C
+75,0,3,Graham Miss Beatrice,female,17,1,0,3.76,S
+76,1,1,Patterson Miss Violet,female,32,0,0,94.2,S
+77,1,1,Carter Mr Howard,male,62,2,2,28.56,S
+78,0,3,Evans Mr Andrew,male,16,0,0,11.86,S
+79,1,2,Taylor Mrs Alfred (Jane),female,27,0,0,22.39,Q
+80,1,2,Long Mrs Frank (Eleanor),female,22,0,1,23.96,S
+81,1,3,Jones Miss Beatrice,female,27,1,1,10.09,Q
+82,1,2,Roberts Mr David,male,47,4,0,27.55,C
+83,0,1,Hall Mr Howard,male,33,0,2,61.16,C
+84,0,3,Stone Mr Daniel,male,37,1,0,10.07,S
+85,1,3,Watson Mrs Hugh (Gladys),female,39,0,1,18.07,S
+86,0,2,Kelly Mr Edward,male,46,0,2,19.63,Q
+87,0,3,Barnes Mr Arthur,male,13,0,0,1.72,Q
+88,0,3,Mitchell Mr William,male,18,0,0,8.92,S
+89,0,1,Miller Mr James,male,42,0,0,109.63,C
+90,1,2,Smith Miss Nellie,female,34,0,0,33.41,S
+91,0,3,Foster Mr Alfred,male,11,0,0,6.09,S
+92,0,1,Anderson Mr Norman,male,49,1,0,42.16,S
+93,1,1,Ford Mr Raymond,male,81,1,1,75.57,S
+94,0,3,Kelly Miss Julia,female,29,0,0,1.43,S
+95,0,2,Davis Mrs Raymond (Ethel),female,12,0,0,24.07,S
+96,1,2,Allen Miss Margaret,female,10,0,0,22.93,S
+97,1,3,Sullivan Miss Lillian,female,10,2,0,9.04,C
+98,0,3,Young Mr Bernard,male,22,0,0,3.63,S
+99,1,1,Evans Miss Julia,female,40,0,0,130.66,C
+100,0,3,Young Mr Alexander,male,15,4,0,8.4,S
+101,0,3,Johnson Mr Martin,male,31,1,0,5.66,C
+102,1,1,Graham Mrs Bernard (Florence),female,27,0,0,106.66,Q
+103,1,1,West Mr Frank,male,42,3,0,53.59,C
+104,0,3,Griffin Mr Francis,male,30,0,0,8.56,Q
+105,1,3,Lewis Mr Frank,male,36,4,0,11.21,S
+106,1,3,Simmons Mrs Joseph (Beatrice),female,23,3,2,4.79,S
+107,0,2,Moore Mr Walter,male,27,0,0,15.2,S
+108,0,2,Howard Miss Sarah,female,20,0,0,23.54,S
+109,1,3,Coleman Miss Florence,female,34,0,0,14.25,S
+110,0,3,Holland Mr George,male,21,1,0,11.26,S
+111,0,2,Clark Mr Charles,male,34,0,2,25.59,S
+112,1,3,Washington Miss Lucy,female,18,0,1,5.88,S
+113,0,3,Griffin Mr Lawrence,male,33,0,0,9.61,S
+114,1,1,Roberts Mr Frederick,male,21,2,0,52.77,S
+115,0,3,Taylor Mr Henry,male,44,0,1,8.98,C
+116,0,2,Washington Mr Samuel,male,44,0,0,5.2,S
+117,1,2,Williams Miss Eleanor,female,37,1,2,22.93,S
+118,0,3,Morris Mr Ernest,male,28,0,1,6.4,Q
+119,0,2,Rogers Mr Walter,male,32,3,1,6.66,S
+120,0,2,Cooper Mr Raymond,male,24,4,2,19.36,S
+121,0,3,Bryant Mrs Frederick (Clara),female,39,0,0,18.39,C
+122,1,1,Long Miss Rose,female,37,1,0,83.39,S
+123,1,2,Williams Miss Edith,female,23,0,1,19.98,S
+124,0,3,Fox Mr Bernard,male,14,1,0,16.58,S
+125,0,3,Allen Mr Bernard,male,30,0,0,5.99,S
+126,1,1,Long Miss Agnes,female,48,0,0,56.47,C
+127,0,2,Graham Mr Joseph,male,25,0,3,19.5,S
+128,0,3,Parker Mr Patrick,male,16,1,0,9.01,C
+129,0,1,Brooks Mr Henry,male,39,0,0,41.76,S
+130,0,1,Hayes Mr Victor,male,21,0,3,0,Q
+131,0,3,Evans Mr Albert,male,36,2,1,12.43,S
+132,1,2,Hayes Mrs Cecil (Ada),female,11,4,0,27.59,S
+133,1,3,Fox Mr Michael,male,30,0,0,5.24,S
+134,0,3,Myers Mr Carl,male,26,0,0,12.84,C
+135,1,2,King Mrs Victor (Edith),female,19,1,0,35.9,S
+136,0,3,Morgan Mr Oscar,male,27,0,0,12.56,S
+137,1,1,Mitchell Mrs Carl (Gladys),female,28,0,0,48.38,S
+138,0,1,Phillips Mr Michael,male,51,0,0,25.22,Q
+139,0,3,Washington Miss Jane,female,24,1,0,10.52,S
+140,0,1,Carter Mr Clarence,male,13,1,0,39.2,S
+141,0,1,Long Mr Martin,male,53,0,2,47.59,C
+142,1,1,Davis Mrs Clarence (Helen),female,28,4,0,97.47,S
+143,0,3,Morris Mr Leonard,male,34,1,0,15.27,S
+144,0,3,Wilson Mr Charles,male,25,1,0,0.28,S
+145,1,2,Campbell Mrs Alexander (Pearl),female,35,0,1,24.09,S
+146,1,2,Mitchell Mr Andrew,male,5,0,2,14.08,C
+147,1,3,Green Miss Minnie,female,20,1,1,2.66,C
+148,1,1,Graham Mrs Peter (Alice),female,24,0,1,98.22,C
+149,0,3,Clark Mr Lawrence,male,38,0,1,10.18,C
+150,1,3,Roberts Mr Benjamin,male,25,0,0,6.77,S
+151,1,1,Powell Miss Mary,female,27,0,0,84.04,Q
+152,1,3,Harris Miss Elsie,female,37,0,2,20.59,S
+153,0,3,Barnes Mr Alexander,male,25,0,0,5.92,S
+154,0,2,Stewart Mr Frank,male,21,0,1,20.28,S
+155,0,2,Cooper Mr Benjamin,male,35,0,1,28.32,C
+156,0,3,Ward Mr Alexander,male,7,0,0,9.6,S
+157,1,1,Patterson Mrs Cecil (Mary),female,47,2,0,69.95,S
+158,0,3,West Mr Harold,male,20,0,0,6.44,S
+159,1,3,Price Mr Charles,male,26,0,0,12.29,C
+160,1,2,Hughes Mrs Clarence (Marie),female,31,0,0,23.22,Q
+161,0,1,Stone Mr John,male,34,0,2,63.59,S
+162,1,1,Sullivan Mr Charles,male,44,0,3,57.43,S
+163,1,3,Ford Miss Ella,female,25,0,1,15.08,S
+164,0,3,Scott Mr David,male,4,0,0,4.99,S
+165,0,2,Young Mr George,male,26,0,0,19.89,S
+166,0,3,Davis Mr Louis,male,27,4,0,14.81,S
+167,1,1,Wood Mrs Edward (Nellie),female,36,3,0,100.58,S
+168,0,2,Moore Mr Patrick,male,37,1,2,18.51,Q
+169,0,1,Long Mr Norman,male,21,4,0,71.04,C
+170,0,3,Nelson Mr Leonard,male,39,0,1,6.37,C
+171,0,1,Walker Mr Leonard,male,41,1,3,78.97,C
+172,0,3,Palmer Mr Michael,male,41,0,0,11.84,S
+173,0,3,Young Mr Clarence,male,18,0,0,8.45,S
+174,1,1,Edwards Mr Walter,male,32,0,3,25.22,S
+175,1,1,Phillips Mr Cecil,male,41,0,0,77.22,Q
+176,0,3,Simmons Mr Victor,male,21,0,0,7.92,Q
+177,1,3,Wood Mr Robert,male,26,4,2,10.2,S
+178,1,1,Cooper Miss Mary,female,42,0,0,114.92,S
+179,1,1,Russell Mrs Peter (Florence),female,39,4,0,70.97,S
+180,0,1,Evans Mr Lawrence,male,72,1,0,37.23,S
+181,0,2,Ward Mr Frederick,male,20,1,0,20.87,S
+182,1,3,Bailey Mr Bernard,male,33,2,0,15.75,S
+183,0,3,Kelly Mr Robert,male,33,4,0,3.27,S
+184,0,3,Collins Miss Beatrice,female,11,0,1,16.83,S
+185,1,3,Robinson Mr Albert,male,24,0,0,13.67,Q
+186,1,2,Watson Miss Ada,female,27,0,0,15.61,S
+187,0,3,Edwards Mrs Peter (Elizabeth),female,23,1,0,14.0,S
+188,1,2,Ross Miss Rose,female,17,0,0,16.95,S
+189,0,3,Thompson Mr Robert,male,31,0,0,6.3,Q
+190,1,3,Thomas Mrs Albert (Margaret),female,20,1,1,16.04,S
+191,0,3,Collins Mr Frank,male,6,3,1,14.05,Q
+192,1,1,Miller Miss Jean,female,32,0,1,96.32,S
+193,0,3,Young Mr Robert,male,24,3,0,0,Q
+194,1,3,Palmer Mrs Patrick (Ida),female,6,0,2,19.31,S
+195,0,3,Ward Mrs Cecil (Catherine),female,29,0,0,12.63,S
+196,0,3,Evans Mr Raymond,male,34,2,0,15.13,S
+197,1,1,Morgan Mrs Eugene (Gertrude),female,47,0,1,80.08,S
+198,0,3,Price Mrs William (Caroline),female,28,1,2,11.5,S
+199,0,3,Anderson Mr Francis,male,29,1,0,13.15,Q
+200,1,3,Morgan Mrs Michael (Ruth),female,32,0,0,15.74,S
+201,0,3,Myers Miss Mabel,female,16,0,0,7.45,C
+202,0,3,Patterson Mr David,male,16,1,0,4.04,S
+203,1,3,Martin Mr Eugene,male,21,4,0,8.96,S
+204,1,3,Sanders Mrs Leonard (Martha),female,16,4,0,18.0,C
+205,0,3,Kelly Mr Thomas,male,34,0,0,7.46,Q
+206,0,2,Evans Mr Louis,male,39,1,0,13.67,S
+207,0,2,Stone Mr Bernard,male,39,0,0,20.93,S
+208,1,3,Martin Miss Ada,female,37,0,1,21.27,S
+209,0,1,Turner Mr David,male,23,0,0,50.32,S
+210,1,1,Murphy Mrs Harold (Catherine),female,16,0,1,55.94,C
+211,1,1,Nelson Mr Albert,male,15,4,1,36.28,Q
+212,0,3,Sanders Mr Harold,male,18,0,0,9.02,S
+213,1,1,Holland Miss Emma,female,11,3,1,36.91,C
+214,0,1,Hall Mr Alexander,male,40,0,0,83.53,C
+215,0,3,Walker Mr Ernest,male,24,2,2,8.37,S
+216,1,3,Walker Mr Daniel,male,23,1,0,12.96,Q
+217,0,3,Sanders Mr Hugh,male,47,0,0,5.73,S
+218,0,2,Bryant Mr Leonard,male,24,0,0,19.07,Q
+219,1,1,Stone Miss Elsie,female,42,1,0,97.12,C
+220,0,3,Hunt Mr David,male,30,0,0,11.73,S
+221,1,1,Brooks Miss Mabel,female,29,0,0,51.15,S
+222,0,3,Holland Mr Norman,male,17,0,0,0,S
+223,0,3,Barnes Mr Frank,male,19,1,1,1.81,S
+224,1,1,Taylor Mrs Ernest (Ruth),female,50,0,2,103.28,Q
+225,0,3,Moore Mr Ralph,male,36,0,0,18.79,Q
+226,1,3,Hamilton Mr Walter,male,18,0,0,5.47,S
+227,1,1,Holland Mrs Ralph (Clara),female,39,0,2,56.42,S
+228,0,3,Powell Miss Rose,female,17,0,0,9.95,S
+229,1,1,Nelson Mrs George (Gertrude),female,44,4,1,103.42,S
+230,0,3,Stone Mr Hugh,male,34,1,1,15.12,Q
+231,0,3,Parker Mrs James (Clara),female,31,3,1,13.14,C
+232,0,3,Butler Mr Thomas,male,13,0,0,5.01,S
+233,0,1,Simmons Mr Hugh,male,36,0,0,84.9,S
+234,0,3,Fox Mr Hugh,male,31,1,0,7.56,S
+235,1,3,West Mrs Peter (Bertha),female,21,0,0,13.11,S
+236,0,3,Wright Mr Henry,male,41,1,0,6.49,S
+237,0,1,Johnson Mr Thomas,male,35,1,0,40.21,S
+238,0,3,Chapman Mr Arthur,male,16,0,1,13.7,S
+239,1,2,Perry Miss Ida,female,30,2,0,21.66,S
+240,0,3,Murphy Mr Lawrence,male,23,4,1,7.45,S
+241,0,3,Hamilton Mr Louis,male,14,0,2,10.87,C
+242,1,1,Thompson Mr Benjamin,male,31,1,0,41.87,Q
+243,0,2,Phillips Mr Robert,male,30,1,1,5.65,S
+244,0,3,Scott Mr Richard,male,23,4,0,9.03,C
+245,0,3,Mitchell Mr Frank,male,26,3,2,5.43,C
+246,0,3,Chapman Mr Andrew,male,33,2,0,11.5,S
+247,0,3,Hayes Mr George,male,41,0,1,9.84,S
+248,0,3,Thomas Mrs Charles (Clara),female,30,0,1,7.68,S
+249,0,3,Palmer Mr Eugene,male,21,4,1,18.09,C
+250,0,3,Davis Mr Harry,male,34,0,0,10.84,S
